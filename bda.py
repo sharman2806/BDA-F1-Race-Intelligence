@@ -145,7 +145,7 @@ def display_table(df, height=None):
     if df is None or df.empty:
         st.info("No records are available in this CSV export.")
     else:
-        st.dataframe(df, use_container_width=True, hide_index=True, height=height)
+        st.dataframe(df, use_container_width=True, hide_index=True)
 
 def metric_value(df, aliases):
     column = first_existing(df, aliases)
