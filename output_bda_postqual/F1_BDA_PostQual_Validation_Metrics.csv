@@ -1,0 +1,2 @@
+model,MAE,RMSE,R2,winner_accuracy_percent,top10_accuracy_percent,validation_races,correct_winners
+Post-Qualifying Random Forest,2.4424403138232114,3.2464064247143662,0.6134039199085838,52.38095238095239,85.55555555555556,63,33

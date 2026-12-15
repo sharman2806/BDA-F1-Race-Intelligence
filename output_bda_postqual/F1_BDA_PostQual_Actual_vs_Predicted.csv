@@ -1,0 +1,177 @@
+round,driver_key,raceId,year,race_name,circuitId,driverId,predicted_driver_name,qualifying_position,predicted_position,predicted_rank,actual_driver_name,actual_position,status,absolute_error
+16.0,max verstappen,1184,2026.0,Bahrain Grand Prix,3,830,Max Verstappen,1.0,1.907381430294912,1,Max Verstappen,1.0,Finished,0.9073814302949119
+16.0,andrea kimi antonelli,1184,2026.0,Bahrain Grand Prix,3,863,Andrea Kimi Antonelli,4.0,4.203554782416946,2,Kimi Antonelli,2.0,Finished,2.203554782416946
+16.0,lewis hamilton,1184,2026.0,Bahrain Grand Prix,3,1,Lewis Hamilton,2.0,4.424629630080329,3,Lewis Hamilton,3.0,Finished,1.4246296300803287
+16.0,isack hadjar,1184,2026.0,Bahrain Grand Prix,3,872,Isack Hadjar,3.0,5.109126133620387,4,Isack Hadjar,5.0,Finished,0.10912613362038659
+16.0,lando norris,1184,2026.0,Bahrain Grand Prix,3,846,Lando Norris,6.0,5.879987398839494,5,Lando Norris,9.0,Finished,3.1200126011605063
+16.0,oscar piastri,1184,2026.0,Bahrain Grand Prix,3,857,Oscar Piastri,7.0,6.409401880607933,6,Oscar Piastri,6.0,Finished,0.40940188060793314
+16.0,charles leclerc,1184,2026.0,Bahrain Grand Prix,3,844,Charles Leclerc,5.0,6.607470504655181,7,Charles Leclerc,4.0,Finished,2.607470504655181
+16.0,george russell,1184,2026.0,Bahrain Grand Prix,3,847,George Russell,8.0,6.624720235881243,8,George Russell,20.0,DNF,13.375279764118757
+16.0,gabriel bortoleto,1184,2026.0,Bahrain Grand Prix,3,866,Gabriel Bortoleto,10.0,10.166473142297551,9,Gabriel Bortoleto,18.0,Finished,7.833526857702449
+16.0,liam lawson,1184,2026.0,Bahrain Grand Prix,3,859,Liam Lawson,11.0,10.576894275859026,10,Liam Lawson,7.0,Finished,3.5768942758590256
+16.0,pierre gasly,1184,2026.0,Bahrain Grand Prix,3,842,Pierre Gasly,9.0,10.848688890283857,11,Pierre Gasly,16.0,Finished,5.1513111097161435
+16.0,arvid lindblad,1184,2026.0,Bahrain Grand Prix,3,876,Arvid Lindblad,16.0,11.984149551310871,12,Arvid Lindblad,10.0,Finished,1.9841495513108711
+16.0,carlos sainz,1184,2026.0,Bahrain Grand Prix,3,832,Carlos Sainz,13.0,12.0514106729605,13,Carlos Sainz,17.0,Finished,4.9485893270395
+16.0,fernando alonso,1184,2026.0,Bahrain Grand Prix,3,4,Fernando Alonso,12.0,12.102299231377966,14,Fernando Alonso,8.0,Finished,4.102299231377966
+16.0,franco colapinto,1184,2026.0,Bahrain Grand Prix,3,861,Franco Colapinto,15.0,12.141628822964998,15,Franco Colapinto,13.0,Finished,0.8583711770350018
+16.0,nico hulkenberg,1184,2026.0,Bahrain Grand Prix,3,807,Nico Hülkenberg,17.0,12.546640356982431,16,Nico Hulkenberg,11.0,Finished,1.5466403569824312
+16.0,lance stroll,1184,2026.0,Bahrain Grand Prix,3,840,Lance Stroll,14.0,13.207152467171335,17,Lance Stroll,12.0,Finished,1.2071524671713352
+16.0,esteban ocon,1184,2026.0,Bahrain Grand Prix,3,839,Esteban Ocon,19.0,14.515558743266428,18,Esteban Ocon,15.0,Finished,0.48444125673357163
+16.0,oliver bearman,1184,2026.0,Bahrain Grand Prix,3,860,Oliver Bearman,18.0,15.119515891626484,19,Oliver Bearman,14.0,Finished,1.1195158916264845
+16.0,sergio perez,1184,2026.0,Bahrain Grand Prix,3,815,Sergio Pérez,22.0,15.529038888025164,20,Sergio Perez,19.0,Finished,3.4709611119748356
+16.0,alexander albon,1184,2026.0,Bahrain Grand Prix,3,848,Alexander Albon,20.0,16.280294249348337,21,Alexander Albon,,DNF,
+16.0,valtteri bottas,1184,2026.0,Bahrain Grand Prix,3,822,Valtteri Bottas,21.0,17.139769763549783,22,Valtteri Bottas,,NC,
+17.0,max verstappen,1185,2026.0,Singapore Grand Prix,15,830,Max Verstappen,1.0,1.8447164405508951,1,Max Verstappen,1.0,Finished,0.8447164405508951
+17.0,andrea kimi antonelli,1185,2026.0,Singapore Grand Prix,15,863,Andrea Kimi Antonelli,4.0,4.043247754695256,2,Kimi Antonelli,3.0,Finished,1.0432477546952557
+17.0,lando norris,1185,2026.0,Singapore Grand Prix,15,846,Lando Norris,5.0,4.116419354650218,3,Lando Norris,4.0,Finished,0.11641935465021813
+17.0,charles leclerc,1185,2026.0,Singapore Grand Prix,15,844,Charles Leclerc,2.0,4.804822873852395,4,Charles Leclerc,2.0,Finished,2.8048228738523946
+17.0,george russell,1185,2026.0,Singapore Grand Prix,15,847,George Russell,6.0,5.128554643221859,5,George Russell,9.0,Finished,3.871445356778141
+17.0,lewis hamilton,1185,2026.0,Singapore Grand Prix,15,1,Lewis Hamilton,3.0,5.911430026758827,6,Lewis Hamilton,6.0,Finished,0.08856997324117266
+17.0,oscar piastri,1185,2026.0,Singapore Grand Prix,15,857,Oscar Piastri,7.0,6.263619057022758,7,Oscar Piastri,5.0,Finished,1.2636190570227583
+17.0,arvid lindblad,1185,2026.0,Singapore Grand Prix,15,876,Arvid Lindblad,10.0,9.030966016461177,8,Arvid Lindblad,15.0,Finished,5.969033983538823
+17.0,liam lawson,1185,2026.0,Singapore Grand Prix,15,859,Liam Lawson,9.0,9.033438778273627,9,Liam Lawson,7.0,Finished,2.033438778273627
+17.0,isack hadjar,1185,2026.0,Singapore Grand Prix,15,872,Isack Hadjar,22.0,9.036618566618564,10,Isack Hadjar,10.0,Finished,0.9633814333814357
+17.0,pierre gasly,1185,2026.0,Singapore Grand Prix,15,842,Pierre Gasly,8.0,10.452344609693773,11,Pierre Gasly,11.0,Finished,0.5476553903062271
+17.0,nico hulkenberg,1185,2026.0,Singapore Grand Prix,15,807,Nico Hülkenberg,11.0,11.48940126281706,12,Nico Hulkenberg,8.0,Finished,3.4894012628170596
+17.0,esteban ocon,1185,2026.0,Singapore Grand Prix,15,839,Esteban Ocon,13.0,11.577081975346786,13,Esteban Ocon,13.0,Finished,1.4229180246532138
+17.0,oliver bearman,1185,2026.0,Singapore Grand Prix,15,860,Oliver Bearman,12.0,11.77074590750554,14,Oliver Bearman,12.0,Finished,0.22925409249445927
+17.0,carlos sainz,1185,2026.0,Singapore Grand Prix,15,832,Carlos Sainz,14.0,12.463893943726056,15,Carlos Sainz,14.0,Finished,1.536106056273944
+17.0,franco colapinto,1185,2026.0,Singapore Grand Prix,15,861,Franco Colapinto,16.0,12.61908376505398,16,Franco Colapinto,,DNF,
+17.0,gabriel bortoleto,1185,2026.0,Singapore Grand Prix,15,866,Gabriel Bortoleto,15.0,12.926886780360554,17,Gabriel Bortoleto,,DNF,
+17.0,fernando alonso,1185,2026.0,Singapore Grand Prix,15,4,Fernando Alonso,17.0,14.139598895887811,18,Fernando Alonso,16.0,Finished,1.8604011041121886
+17.0,lance stroll,1185,2026.0,Singapore Grand Prix,15,840,Lance Stroll,19.0,14.986603827219374,19,Lance Stroll,,DNF,
+17.0,sergio perez,1185,2026.0,Singapore Grand Prix,15,815,Sergio Pérez,20.0,16.039288465561157,20,Sergio Perez,17.0,Finished,0.9607115344388433
+17.0,alexander albon,1185,2026.0,Singapore Grand Prix,15,848,Alexander Albon,18.0,16.25064384350651,21,Alexander Albon,18.0,DNF,1.7493561564934907
+17.0,valtteri bottas,1185,2026.0,Singapore Grand Prix,15,822,Valtteri Bottas,21.0,17.656509975192854,22,Valtteri Bottas,19.0,Finished,1.3434900248071457
+18.0,andrea kimi antonelli,1186,2026.0,United States Grand Prix,69,863,Andrea Kimi Antonelli,1.0,3.3333885651385655,1,Kimi Antonelli,1.0,Finished,2.3333885651385655
+18.0,max verstappen,1186,2026.0,United States Grand Prix,69,830,Max Verstappen,2.0,3.444916155522227,2,Max Verstappen,3.0,Finished,0.4449161555222272
+18.0,lewis hamilton,1186,2026.0,United States Grand Prix,69,1,Lewis Hamilton,5.0,5.135576327656012,3,Lewis Hamilton,4.0,Finished,1.135576327656012
+18.0,george russell,1186,2026.0,United States Grand Prix,69,847,George Russell,6.0,5.259204318272415,4,George Russell,8.0,Finished,2.740795681727585
+18.0,isack hadjar,1186,2026.0,United States Grand Prix,69,872,Isack Hadjar,3.0,5.296192772478608,5,Isack Hadjar,6.0,Finished,0.7038072275213922
+18.0,lando norris,1186,2026.0,United States Grand Prix,69,846,Lando Norris,8.0,5.97189213685924,6,Lando Norris,5.0,Finished,0.9718921368592399
+18.0,charles leclerc,1186,2026.0,United States Grand Prix,69,844,Charles Leclerc,4.0,6.142507258570226,7,Charles Leclerc,2.0,Finished,4.142507258570226
+18.0,oscar piastri,1186,2026.0,United States Grand Prix,69,857,Oscar Piastri,7.0,6.511607100961812,8,Oscar Piastri,7.0,Finished,0.48839289903818806
+18.0,arvid lindblad,1186,2026.0,United States Grand Prix,69,876,Arvid Lindblad,9.0,8.76745753780019,9,Arvid Lindblad,12.0,Finished,3.2325424621998096
+18.0,liam lawson,1186,2026.0,United States Grand Prix,69,859,Liam Lawson,10.0,8.853594005546341,10,Liam Lawson,9.0,Finished,0.14640599445365865
+18.0,pierre gasly,1186,2026.0,United States Grand Prix,69,842,Pierre Gasly,11.0,10.9053639091238,11,Pierre Gasly,10.0,Finished,0.9053639091237997
+18.0,nico hulkenberg,1186,2026.0,United States Grand Prix,69,807,Nico Hülkenberg,12.0,11.489627569901211,12,Nico Hulkenberg,11.0,Finished,0.48962756990121115
+18.0,franco colapinto,1186,2026.0,United States Grand Prix,69,861,Franco Colapinto,14.0,12.047566188037017,13,Franco Colapinto,,DNF,
+18.0,gabriel bortoleto,1186,2026.0,United States Grand Prix,69,866,Gabriel Bortoleto,13.0,12.840185344090298,14,Gabriel Bortoleto,13.0,Finished,0.15981465590970245
+18.0,esteban ocon,1186,2026.0,United States Grand Prix,69,839,Esteban Ocon,17.0,13.330973158064307,15,Esteban Ocon,14.0,Finished,0.6690268419356933
+18.0,oliver bearman,1186,2026.0,United States Grand Prix,69,860,Oliver Bearman,16.0,13.765219807283975,16,Oliver Bearman,,DNF,
+18.0,fernando alonso,1186,2026.0,United States Grand Prix,69,4,Fernando Alonso,15.0,13.957856851573734,17,Fernando Alonso,16.0,Finished,2.042143148426266
+18.0,lance stroll,1186,2026.0,United States Grand Prix,69,840,Lance Stroll,18.0,14.67825004745446,18,Lance Stroll,15.0,Finished,0.32174995254553984
+18.0,carlos sainz,1186,2026.0,United States Grand Prix,69,832,Carlos Sainz,19.0,14.809513714236752,19,Carlos Sainz,18.0,Finished,3.1904862857632477
+18.0,sergio perez,1186,2026.0,United States Grand Prix,69,815,Sergio Pérez,21.0,16.03766570398102,20,Sergio Perez,19.0,Finished,2.9623342960189802
+18.0,alexander albon,1186,2026.0,United States Grand Prix,69,848,Alexander Albon,20.0,16.292386122418026,21,Alexander Albon,17.0,Finished,0.7076138775819736
+18.0,valtteri bottas,1186,2026.0,United States Grand Prix,69,822,Valtteri Bottas,22.0,17.374690482049832,22,Valtteri Bottas,,DNF,
+19.0,lewis hamilton,1187,2026.0,Mexico City Grand Prix,32,1,Lewis Hamilton,1.0,3.16061033963743,1,Lewis Hamilton,2.0,Finished,1.1606103396374299
+19.0,george russell,1187,2026.0,Mexico City Grand Prix,32,847,George Russell,2.0,3.2419740657151506,2,George Russell,6.0,Finished,2.7580259342848494
+19.0,max verstappen,1187,2026.0,Mexico City Grand Prix,32,830,Max Verstappen,4.0,3.7433462241787434,3,Max Verstappen,1.0,Finished,2.7433462241787434
+19.0,andrea kimi antonelli,1187,2026.0,Mexico City Grand Prix,32,863,Andrea Kimi Antonelli,5.0,4.272818008427695,4,Kimi Antonelli,3.0,Finished,1.272818008427695
+19.0,lando norris,1187,2026.0,Mexico City Grand Prix,32,846,Lando Norris,6.0,5.510702976382365,5,Lando Norris,5.0,Finished,0.5107029763823654
+19.0,charles leclerc,1187,2026.0,Mexico City Grand Prix,32,844,Charles Leclerc,3.0,5.752111078274703,6,Charles Leclerc,4.0,Finished,1.7521110782747034
+19.0,isack hadjar,1187,2026.0,Mexico City Grand Prix,32,872,Isack Hadjar,7.0,6.355511604845391,7,Isack Hadjar,9.0,Finished,2.6444883951546094
+19.0,arvid lindblad,1187,2026.0,Mexico City Grand Prix,32,876,Arvid Lindblad,8.0,8.717253834036542,8,Arvid Lindblad,,DNF,
+19.0,oscar piastri,1187,2026.0,Mexico City Grand Prix,32,857,Oscar Piastri,12.0,8.919222464221528,9,Oscar Piastri,13.0,Finished,4.080777535778472
+19.0,franco colapinto,1187,2026.0,Mexico City Grand Prix,32,861,Franco Colapinto,11.0,9.882642315201705,10,Franco Colapinto,15.0,Finished,5.117357684798295
+19.0,nico hulkenberg,1187,2026.0,Mexico City Grand Prix,32,807,Nico Hülkenberg,10.0,9.904621410769934,11,Nico Hulkenberg,14.0,Finished,4.095378589230066
+19.0,esteban ocon,1187,2026.0,Mexico City Grand Prix,32,839,Esteban Ocon,,10.568589348664862,12,,,,
+19.0,pierre gasly,1187,2026.0,Mexico City Grand Prix,32,842,Pierre Gasly,9.0,10.690503806565966,13,Pierre Gasly,17.0,Finished,6.309496193434034
+19.0,oliver bearman,1187,2026.0,Mexico City Grand Prix,32,860,Oliver Bearman,14.0,12.41353368516266,14,Oliver Bearman,,DNF,
+19.0,gabriel bortoleto,1187,2026.0,Mexico City Grand Prix,32,866,Gabriel Bortoleto,13.0,12.673798510995027,15,Gabriel Bortoleto,8.0,Finished,4.673798510995027
+19.0,liam lawson,1187,2026.0,Mexico City Grand Prix,32,859,Liam Lawson,22.0,12.835871151633256,16,Liam Lawson,7.0,Finished,5.835871151633256
+19.0,carlos sainz,1187,2026.0,Mexico City Grand Prix,32,832,Carlos Sainz,15.0,13.054064129788712,17,Carlos Sainz,12.0,Finished,1.0540641297887117
+19.0,fernando alonso,1187,2026.0,Mexico City Grand Prix,32,4,Fernando Alonso,17.0,14.335866696634403,18,Fernando Alonso,,DNF,
+19.0,lance stroll,1187,2026.0,Mexico City Grand Prix,32,840,Lance Stroll,19.0,14.804267492552706,19,Lance Stroll,,DNF,
+19.0,alexander albon,1187,2026.0,Mexico City Grand Prix,32,848,Alexander Albon,16.0,15.694338481367982,20,Alexander Albon,11.0,Finished,4.694338481367982
+19.0,sergio perez,1187,2026.0,Mexico City Grand Prix,32,815,Sergio Pérez,20.0,16.293483853872257,21,Sergio Perez,16.0,Finished,0.2934838538722566
+19.0,valtteri bottas,1187,2026.0,Mexico City Grand Prix,32,822,Valtteri Bottas,21.0,17.105569164738288,22,Valtteri Bottas,,DNF,
+20.0,lando norris,1188,2026.0,São Paulo Grand Prix,18,846,Lando Norris,1.0,1.8634235089824058,1,Lando Norris,1.0,Finished,0.8634235089824058
+20.0,george russell,1188,2026.0,São Paulo Grand Prix,18,847,George Russell,2.0,3.387498171544162,2,George Russell,4.0,Finished,0.6125018284558381
+20.0,andrea kimi antonelli,1188,2026.0,São Paulo Grand Prix,18,863,Andrea Kimi Antonelli,3.0,3.842463414960193,3,Kimi Antonelli,5.0,Finished,1.1575365850398072
+20.0,max verstappen,1188,2026.0,São Paulo Grand Prix,18,830,Max Verstappen,16.0,5.223555916305917,4,Max Verstappen,2.0,Finished,3.2235559163059166
+20.0,isack hadjar,1188,2026.0,São Paulo Grand Prix,18,872,Isack Hadjar,7.0,6.573104702468639,5,Isack Hadjar,3.0,Finished,3.5731047024686386
+20.0,liam lawson,1188,2026.0,São Paulo Grand Prix,18,859,Liam Lawson,5.0,6.637140952602461,6,Liam Lawson,7.0,Finished,0.3628590473975386
+20.0,nico hulkenberg,1188,2026.0,São Paulo Grand Prix,18,807,Nico Hülkenberg,6.0,7.181758095355072,7,Nico Hulkenberg,10.0,Finished,2.8182419046449283
+20.0,charles leclerc,1188,2026.0,São Paulo Grand Prix,18,844,Charles Leclerc,4.0,7.263180067752839,8,Charles Leclerc,8.0,Finished,0.7368199322471609
+20.0,oscar piastri,1188,2026.0,São Paulo Grand Prix,18,857,Oscar Piastri,12.0,8.946346123682076,9,Oscar Piastri,6.0,Finished,2.9463461236820763
+20.0,lewis hamilton,1188,2026.0,São Paulo Grand Prix,18,1,Lewis Hamilton,11.0,9.013460527755127,10,Lewis Hamilton,9.0,Finished,0.013460527755126961
+20.0,oliver bearman,1188,2026.0,São Paulo Grand Prix,18,860,Oliver Bearman,8.0,10.111603855462798,11,Oliver Bearman,17.0,Finished,6.888396144537202
+20.0,fernando alonso,1188,2026.0,São Paulo Grand Prix,18,4,Fernando Alonso,9.0,10.878625271191096,12,Fernando Alonso,12.0,Finished,1.1213747288089042
+20.0,alexander albon,1188,2026.0,São Paulo Grand Prix,18,848,Alexander Albon,10.0,11.003790481477226,13,Alexander Albon,15.0,Finished,3.9962095185227735
+20.0,esteban ocon,1188,2026.0,São Paulo Grand Prix,18,839,Esteban Ocon,13.0,11.606754449160874,14,,,,
+20.0,arvid lindblad,1188,2026.0,São Paulo Grand Prix,18,876,Arvid Lindblad,14.0,11.739539959581897,15,Arvid Lindblad,11.0,Finished,0.7395399595818972
+20.0,carlos sainz,1188,2026.0,São Paulo Grand Prix,18,832,Carlos Sainz,15.0,12.575925706746835,16,Carlos Sainz,19.0,Finished,6.424074293253165
+20.0,gabriel bortoleto,1188,2026.0,São Paulo Grand Prix,18,866,Gabriel Bortoleto,22.0,13.130631352912696,17,Gabriel Bortoleto,16.0,Finished,2.8693686470873043
+20.0,franco colapinto,1188,2026.0,São Paulo Grand Prix,18,861,Franco Colapinto,17.0,13.316619665403188,18,Franco Colapinto,13.0,Finished,0.31661966540318787
+20.0,pierre gasly,1188,2026.0,São Paulo Grand Prix,18,842,Pierre Gasly,18.0,13.508886927591112,19,Pierre Gasly,14.0,Finished,0.49111307240888813
+20.0,lance stroll,1188,2026.0,São Paulo Grand Prix,18,840,Lance Stroll,19.0,15.300405023667667,20,Lance Stroll,,DNF,
+20.0,sergio perez,1188,2026.0,São Paulo Grand Prix,18,815,Sergio Pérez,21.0,15.78612889271223,21,Sergio Perez,18.0,Finished,2.213871107287771
+20.0,valtteri bottas,1188,2026.0,São Paulo Grand Prix,18,822,Valtteri Bottas,20.0,16.383492790251445,22,Valtteri Bottas,,DNS,
+21.0,max verstappen,1189,2026.0,Las Vegas Grand Prix,80,830,Max Verstappen,2.0,3.339798491509014,1,Max Verstappen,1.0,Finished,2.339798491509014
+21.0,andrea kimi antonelli,1189,2026.0,Las Vegas Grand Prix,80,863,Andrea Kimi Antonelli,1.0,3.618702050264551,2,Kimi Antonelli,4.0,Finished,0.38129794973544895
+21.0,george russell,1189,2026.0,Las Vegas Grand Prix,80,847,George Russell,3.0,3.735604507074648,3,George Russell,9.0,Finished,5.2643954929253525
+21.0,lando norris,1189,2026.0,Las Vegas Grand Prix,80,846,Lando Norris,4.0,4.597586133616849,4,Lando Norris,2.0,Finished,2.597586133616849
+21.0,isack hadjar,1189,2026.0,Las Vegas Grand Prix,80,872,Isack Hadjar,5.0,5.61939607688262,5,Isack Hadjar,15.0,Finished,9.38060392311738
+21.0,oscar piastri,1189,2026.0,Las Vegas Grand Prix,80,857,Oscar Piastri,7.0,6.922500538184396,6,Oscar Piastri,3.0,Finished,3.922500538184396
+21.0,charles leclerc,1189,2026.0,Las Vegas Grand Prix,80,844,Charles Leclerc,11.0,8.083537236317945,7,Charles Leclerc,10.0,Finished,1.9164627636820555
+21.0,arvid lindblad,1189,2026.0,Las Vegas Grand Prix,80,876,Arvid Lindblad,6.0,8.154884523633132,8,Arvid Lindblad,,DNF,
+21.0,lewis hamilton,1189,2026.0,Las Vegas Grand Prix,80,1,Lewis Hamilton,12.0,8.455981404000768,9,Lewis Hamilton,7.0,Finished,1.4559814040007684
+21.0,liam lawson,1189,2026.0,Las Vegas Grand Prix,80,859,Liam Lawson,8.0,8.747849931661362,10,Liam Lawson,14.0,Finished,5.252150068338638
+21.0,franco colapinto,1189,2026.0,Las Vegas Grand Prix,80,861,Franco Colapinto,10.0,9.790509932389563,11,Franco Colapinto,6.0,Finished,3.790509932389563
+21.0,pierre gasly,1189,2026.0,Las Vegas Grand Prix,80,842,Pierre Gasly,9.0,10.155198151726564,12,Pierre Gasly,5.0,Finished,5.155198151726564
+21.0,nico hulkenberg,1189,2026.0,Las Vegas Grand Prix,80,807,Nico Hülkenberg,13.0,11.79444188009362,13,Nico Hulkenberg,11.0,Finished,0.7944418800936202
+21.0,gabriel bortoleto,1189,2026.0,Las Vegas Grand Prix,80,866,Gabriel Bortoleto,15.0,12.308351172415042,14,Gabriel Bortoleto,12.0,Finished,0.3083511724150423
+21.0,carlos sainz,1189,2026.0,Las Vegas Grand Prix,80,832,Carlos Sainz,14.0,12.388700058638108,15,Carlos Sainz,8.0,Finished,4.388700058638108
+21.0,esteban ocon,1189,2026.0,Las Vegas Grand Prix,80,839,Esteban Ocon,17.0,13.558856882748348,16,,,,
+21.0,alexander albon,1189,2026.0,Las Vegas Grand Prix,80,848,Alexander Albon,16.0,14.72432264664506,17,Alexander Albon,,DNS,
+21.0,lance stroll,1189,2026.0,Las Vegas Grand Prix,80,840,Lance Stroll,20.0,14.835147046450071,18,Lance Stroll,17.0,Finished,2.1648529535499286
+21.0,fernando alonso,1189,2026.0,Las Vegas Grand Prix,80,4,Fernando Alonso,19.0,14.852451713475336,19,Fernando Alonso,,DNF,
+21.0,oliver bearman,1189,2026.0,Las Vegas Grand Prix,80,860,Oliver Bearman,22.0,15.252881081855655,20,Oliver Bearman,13.0,Finished,2.252881081855655
+21.0,sergio perez,1189,2026.0,Las Vegas Grand Prix,80,815,Sergio Pérez,18.0,15.296580080269862,21,Sergio Perez,,DNF,
+21.0,valtteri bottas,1189,2026.0,Las Vegas Grand Prix,80,822,Valtteri Bottas,21.0,16.451277948465698,22,Valtteri Bottas,18.0,Finished,1.5487220515343019
+22.0,george russell,1190,2026.0,Qatar Grand Prix,78,847,George Russell,1.0,1.8010735924202335,1,George Russell,2.0,Finished,0.19892640757976654
+22.0,andrea kimi antonelli,1190,2026.0,Qatar Grand Prix,78,863,Andrea Kimi Antonelli,2.0,4.00181302503417,2,Kimi Antonelli,1.0,Finished,3.0018130250341697
+22.0,lando norris,1190,2026.0,Qatar Grand Prix,78,846,Lando Norris,3.0,4.075768759290718,3,Lando Norris,5.0,Finished,0.9242312407092816
+22.0,max verstappen,1190,2026.0,Qatar Grand Prix,78,830,Max Verstappen,6.0,4.917289487299865,4,Max Verstappen,4.0,Finished,0.9172894872998647
+22.0,oscar piastri,1190,2026.0,Qatar Grand Prix,78,857,Oscar Piastri,4.0,4.989433878573835,5,Oscar Piastri,3.0,Finished,1.989433878573835
+22.0,isack hadjar,1190,2026.0,Qatar Grand Prix,78,872,Isack Hadjar,5.0,5.974826470628447,6,Isack Hadjar,8.0,Finished,2.0251735293715534
+22.0,lewis hamilton,1190,2026.0,Qatar Grand Prix,78,1,Lewis Hamilton,9.0,7.848386394254008,7,Lewis Hamilton,6.0,Finished,1.8483863942540077
+22.0,charles leclerc,1190,2026.0,Qatar Grand Prix,78,844,Charles Leclerc,7.0,8.159365750686419,8,Charles Leclerc,7.0,Finished,1.159365750686419
+22.0,arvid lindblad,1190,2026.0,Qatar Grand Prix,78,876,Arvid Lindblad,8.0,8.640772009028177,9,Arvid Lindblad,,DNF,
+22.0,liam lawson,1190,2026.0,Qatar Grand Prix,78,859,Liam Lawson,10.0,9.068333712888847,10,Liam Lawson,9.0,Finished,0.06833371288884749
+22.0,pierre gasly,1190,2026.0,Qatar Grand Prix,78,842,Pierre Gasly,12.0,10.90674857853704,11,Pierre Gasly,14.0,Finished,3.093251421462959
+22.0,oliver bearman,1190,2026.0,Qatar Grand Prix,78,860,Oliver Bearman,11.0,11.574180578592589,12,Oliver Bearman,11.0,Finished,0.5741805785925891
+22.0,esteban ocon,1190,2026.0,Qatar Grand Prix,78,839,Esteban Ocon,15.0,11.669911086421173,13,,,,
+22.0,franco colapinto,1190,2026.0,Qatar Grand Prix,78,861,Franco Colapinto,14.0,11.721595132674226,14,Franco Colapinto,13.0,Finished,1.278404867325774
+22.0,nico hulkenberg,1190,2026.0,Qatar Grand Prix,78,807,Nico Hülkenberg,16.0,12.429257624682746,15,Nico Hulkenberg,12.0,Finished,0.4292576246827462
+22.0,gabriel bortoleto,1190,2026.0,Qatar Grand Prix,78,866,Gabriel Bortoleto,13.0,12.580499799220858,16,Gabriel Bortoleto,10.0,Finished,2.580499799220858
+22.0,carlos sainz,1190,2026.0,Qatar Grand Prix,78,832,Carlos Sainz,17.0,14.428345658022275,17,Carlos Sainz,15.0,Finished,0.5716543419777249
+22.0,fernando alonso,1190,2026.0,Qatar Grand Prix,78,4,Fernando Alonso,19.0,14.553529136940181,18,Fernando Alonso,,DNF,
+22.0,lance stroll,1190,2026.0,Qatar Grand Prix,78,840,Lance Stroll,20.0,15.15951399976626,19,Lance Stroll,,DNF,
+22.0,sergio perez,1190,2026.0,Qatar Grand Prix,78,815,Sergio Pérez,22.0,15.235974530620263,20,Sergio Perez,18.0,Finished,2.764025469379737
+22.0,alexander albon,1190,2026.0,Qatar Grand Prix,78,848,Alexander Albon,18.0,15.352715780194986,21,Alexander Albon,17.0,Finished,1.6472842198050142
+22.0,valtteri bottas,1190,2026.0,Qatar Grand Prix,78,822,Valtteri Bottas,21.0,16.650803305657337,22,Valtteri Bottas,19.0,Finished,2.3491966943426625
+23.0,george russell,1191,2026.0,Abu Dhabi Grand Prix,24,847,George Russell,3.0,4.033499569960767,1,George Russell,4.0,Finished,0.03349956996076742
+23.0,max verstappen,1191,2026.0,Abu Dhabi Grand Prix,24,830,Max Verstappen,4.0,4.364316664752298,2,Max Verstappen,1.0,Finished,3.364316664752298
+23.0,andrea kimi antonelli,1191,2026.0,Abu Dhabi Grand Prix,24,863,Andrea Kimi Antonelli,2.0,4.495534870513419,3,Kimi Antonelli,3.0,Finished,1.4955348705134188
+23.0,isack hadjar,1191,2026.0,Abu Dhabi Grand Prix,24,872,Isack Hadjar,1.0,4.703714376905414,4,Isack Hadjar,8.0,Finished,3.296285623094586
+23.0,oscar piastri,1191,2026.0,Abu Dhabi Grand Prix,24,857,Oscar Piastri,5.0,5.529322106330133,5,Oscar Piastri,2.0,Finished,3.5293221063301328
+23.0,lando norris,1191,2026.0,Abu Dhabi Grand Prix,24,846,Lando Norris,7.0,6.23736833410469,6,Lando Norris,5.0,Finished,1.2373683341046897
+23.0,lewis hamilton,1191,2026.0,Abu Dhabi Grand Prix,24,1,Lewis Hamilton,6.0,6.627472241670662,7,Lewis Hamilton,6.0,Finished,0.6274722416706622
+23.0,charles leclerc,1191,2026.0,Abu Dhabi Grand Prix,24,844,Charles Leclerc,8.0,8.28559629218369,8,Charles Leclerc,7.0,Finished,1.2855962921836905
+23.0,arvid lindblad,1191,2026.0,Abu Dhabi Grand Prix,24,876,Arvid Lindblad,9.0,8.892079073234965,9,Arvid Lindblad,,DNF,
+23.0,liam lawson,1191,2026.0,Abu Dhabi Grand Prix,24,859,Liam Lawson,10.0,9.681255847221008,10,Liam Lawson,13.0,Finished,3.318744152778992
+23.0,pierre gasly,1191,2026.0,Abu Dhabi Grand Prix,24,842,Pierre Gasly,11.0,11.006144392899015,11,Pierre Gasly,9.0,Finished,2.0061443928990155
+23.0,nico hulkenberg,1191,2026.0,Abu Dhabi Grand Prix,24,807,Nico Hülkenberg,12.0,11.731445432077138,12,Nico Hulkenberg,12.0,Finished,0.2685545679228625
+23.0,franco colapinto,1191,2026.0,Abu Dhabi Grand Prix,24,861,Franco Colapinto,13.0,12.124271515151788,13,Franco Colapinto,11.0,Finished,1.1242715151517881
+23.0,oliver bearman,1191,2026.0,Abu Dhabi Grand Prix,24,860,Oliver Bearman,14.0,12.341650117084596,14,Oliver Bearman,10.0,Finished,2.341650117084596
+23.0,carlos sainz,1191,2026.0,Abu Dhabi Grand Prix,24,832,Carlos Sainz,15.0,12.539066843790144,15,Carlos Sainz,14.0,Finished,1.4609331562098564
+23.0,gabriel bortoleto,1191,2026.0,Abu Dhabi Grand Prix,24,866,Gabriel Bortoleto,16.0,12.754488194316894,16,Gabriel Bortoleto,,DNF,
+23.0,esteban ocon,1191,2026.0,Abu Dhabi Grand Prix,24,839,Esteban Ocon,18.0,13.460483910749579,17,,,,
+23.0,lance stroll,1191,2026.0,Abu Dhabi Grand Prix,24,840,Lance Stroll,20.0,14.569666636277507,18,Lance Stroll,18.0,Finished,3.430333363722493
+23.0,fernando alonso,1191,2026.0,Abu Dhabi Grand Prix,24,4,Fernando Alonso,19.0,14.964861972804643,19,Fernando Alonso,16.0,Finished,1.035138027195357
+23.0,alexander albon,1191,2026.0,Abu Dhabi Grand Prix,24,848,Alexander Albon,17.0,15.376538426289166,20,Alexander Albon,17.0,Finished,1.6234615737108342
+23.0,sergio perez,1191,2026.0,Abu Dhabi Grand Prix,24,815,Sergio Pérez,22.0,15.681577305410638,21,Sergio Perez,19.0,Finished,3.318422694589362
+23.0,valtteri bottas,1191,2026.0,Abu Dhabi Grand Prix,24,822,Valtteri Bottas,21.0,16.786844081027905,22,Valtteri Bottas,,DNF,

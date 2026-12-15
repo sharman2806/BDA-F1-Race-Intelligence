@@ -1,0 +1,9 @@
+round,actual_winner_key,actual_winner,predicted_winner_key,predicted_winner,winner_correct
+16.0,max verstappen,Max Verstappen,max verstappen,Max Verstappen,1
+17.0,max verstappen,Max Verstappen,max verstappen,Max Verstappen,1
+18.0,andrea kimi antonelli,Kimi Antonelli,andrea kimi antonelli,Andrea Kimi Antonelli,1
+19.0,max verstappen,Max Verstappen,lewis hamilton,Lewis Hamilton,0
+20.0,lando norris,Lando Norris,lando norris,Lando Norris,1
+21.0,max verstappen,Max Verstappen,max verstappen,Max Verstappen,1
+22.0,andrea kimi antonelli,Kimi Antonelli,george russell,George Russell,0
+23.0,max verstappen,Max Verstappen,george russell,George Russell,0

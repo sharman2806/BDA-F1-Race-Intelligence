@@ -1,0 +1,2 @@
+model,matched_classified_driver_rows,MAE,RMSE,R2,races_evaluated,correct_winners,winner_accuracy_percent,top10_accuracy_percent
+Post-Qualifying Random Forest,146,2.2319476801044114,2.982154493042733,0.7001035900531825,8,5,62.5,83.75
