@@ -1,0 +1,177 @@
+raceId,year,round,race_name,circuitId,driverId,driver_name,team,qualifying_position,predicted_position,predicted_rank
+1184,2026.0,16.0,Bahrain Grand Prix,3,830,Max Verstappen,Red Bull,1.0,1.907381430294912,1
+1184,2026.0,16.0,Bahrain Grand Prix,3,863,Andrea Kimi Antonelli,Mercedes,4.0,4.203554782416946,2
+1184,2026.0,16.0,Bahrain Grand Prix,3,1,Lewis Hamilton,Ferrari,2.0,4.424629630080329,3
+1184,2026.0,16.0,Bahrain Grand Prix,3,872,Isack Hadjar,Red Bull,3.0,5.109126133620387,4
+1184,2026.0,16.0,Bahrain Grand Prix,3,846,Lando Norris,McLaren,6.0,5.879987398839494,5
+1184,2026.0,16.0,Bahrain Grand Prix,3,857,Oscar Piastri,McLaren,7.0,6.409401880607933,6
+1184,2026.0,16.0,Bahrain Grand Prix,3,844,Charles Leclerc,Ferrari,5.0,6.607470504655181,7
+1184,2026.0,16.0,Bahrain Grand Prix,3,847,George Russell,Mercedes,8.0,6.624720235881243,8
+1184,2026.0,16.0,Bahrain Grand Prix,3,866,Gabriel Bortoleto,Audi,10.0,10.166473142297551,9
+1184,2026.0,16.0,Bahrain Grand Prix,3,859,Liam Lawson,RB F1 Team,11.0,10.576894275859026,10
+1184,2026.0,16.0,Bahrain Grand Prix,3,842,Pierre Gasly,Alpine F1 Team,9.0,10.848688890283857,11
+1184,2026.0,16.0,Bahrain Grand Prix,3,876,Arvid Lindblad,RB F1 Team,16.0,11.984149551310871,12
+1184,2026.0,16.0,Bahrain Grand Prix,3,832,Carlos Sainz,Williams,13.0,12.0514106729605,13
+1184,2026.0,16.0,Bahrain Grand Prix,3,4,Fernando Alonso,Aston Martin,12.0,12.102299231377966,14
+1184,2026.0,16.0,Bahrain Grand Prix,3,861,Franco Colapinto,Alpine F1 Team,15.0,12.141628822964998,15
+1184,2026.0,16.0,Bahrain Grand Prix,3,807,Nico Hülkenberg,Audi,17.0,12.546640356982431,16
+1184,2026.0,16.0,Bahrain Grand Prix,3,840,Lance Stroll,Aston Martin,14.0,13.207152467171335,17
+1184,2026.0,16.0,Bahrain Grand Prix,3,839,Esteban Ocon,Haas F1 Team,19.0,14.515558743266428,18
+1184,2026.0,16.0,Bahrain Grand Prix,3,860,Oliver Bearman,Haas F1 Team,18.0,15.119515891626484,19
+1184,2026.0,16.0,Bahrain Grand Prix,3,815,Sergio Pérez,Cadillac F1 Team,22.0,15.529038888025164,20
+1184,2026.0,16.0,Bahrain Grand Prix,3,848,Alexander Albon,Williams,20.0,16.280294249348337,21
+1184,2026.0,16.0,Bahrain Grand Prix,3,822,Valtteri Bottas,Cadillac F1 Team,21.0,17.139769763549783,22
+1185,2026.0,17.0,Singapore Grand Prix,15,830,Max Verstappen,Red Bull,1.0,1.8447164405508951,1
+1185,2026.0,17.0,Singapore Grand Prix,15,863,Andrea Kimi Antonelli,Mercedes,4.0,4.043247754695256,2
+1185,2026.0,17.0,Singapore Grand Prix,15,846,Lando Norris,McLaren,5.0,4.116419354650218,3
+1185,2026.0,17.0,Singapore Grand Prix,15,844,Charles Leclerc,Ferrari,2.0,4.804822873852395,4
+1185,2026.0,17.0,Singapore Grand Prix,15,847,George Russell,Mercedes,6.0,5.128554643221859,5
+1185,2026.0,17.0,Singapore Grand Prix,15,1,Lewis Hamilton,Ferrari,3.0,5.911430026758827,6
+1185,2026.0,17.0,Singapore Grand Prix,15,857,Oscar Piastri,McLaren,7.0,6.263619057022758,7
+1185,2026.0,17.0,Singapore Grand Prix,15,876,Arvid Lindblad,RB F1 Team,10.0,9.030966016461177,8
+1185,2026.0,17.0,Singapore Grand Prix,15,859,Liam Lawson,RB F1 Team,9.0,9.033438778273627,9
+1185,2026.0,17.0,Singapore Grand Prix,15,872,Isack Hadjar,Red Bull,22.0,9.036618566618564,10
+1185,2026.0,17.0,Singapore Grand Prix,15,842,Pierre Gasly,Alpine F1 Team,8.0,10.452344609693773,11
+1185,2026.0,17.0,Singapore Grand Prix,15,807,Nico Hülkenberg,Audi,11.0,11.48940126281706,12
+1185,2026.0,17.0,Singapore Grand Prix,15,839,Esteban Ocon,Haas F1 Team,13.0,11.577081975346786,13
+1185,2026.0,17.0,Singapore Grand Prix,15,860,Oliver Bearman,Haas F1 Team,12.0,11.77074590750554,14
+1185,2026.0,17.0,Singapore Grand Prix,15,832,Carlos Sainz,Williams,14.0,12.463893943726056,15
+1185,2026.0,17.0,Singapore Grand Prix,15,861,Franco Colapinto,Alpine F1 Team,16.0,12.61908376505398,16
+1185,2026.0,17.0,Singapore Grand Prix,15,866,Gabriel Bortoleto,Audi,15.0,12.926886780360554,17
+1185,2026.0,17.0,Singapore Grand Prix,15,4,Fernando Alonso,Aston Martin,17.0,14.139598895887811,18
+1185,2026.0,17.0,Singapore Grand Prix,15,840,Lance Stroll,Aston Martin,19.0,14.986603827219374,19
+1185,2026.0,17.0,Singapore Grand Prix,15,815,Sergio Pérez,Cadillac F1 Team,20.0,16.039288465561157,20
+1185,2026.0,17.0,Singapore Grand Prix,15,848,Alexander Albon,Williams,18.0,16.25064384350651,21
+1185,2026.0,17.0,Singapore Grand Prix,15,822,Valtteri Bottas,Cadillac F1 Team,21.0,17.656509975192854,22
+1186,2026.0,18.0,United States Grand Prix,69,863,Andrea Kimi Antonelli,Mercedes,1.0,3.3333885651385655,1
+1186,2026.0,18.0,United States Grand Prix,69,830,Max Verstappen,Red Bull,2.0,3.444916155522227,2
+1186,2026.0,18.0,United States Grand Prix,69,1,Lewis Hamilton,Ferrari,5.0,5.135576327656012,3
+1186,2026.0,18.0,United States Grand Prix,69,847,George Russell,Mercedes,6.0,5.259204318272415,4
+1186,2026.0,18.0,United States Grand Prix,69,872,Isack Hadjar,Red Bull,3.0,5.296192772478608,5
+1186,2026.0,18.0,United States Grand Prix,69,846,Lando Norris,McLaren,8.0,5.97189213685924,6
+1186,2026.0,18.0,United States Grand Prix,69,844,Charles Leclerc,Ferrari,4.0,6.142507258570226,7
+1186,2026.0,18.0,United States Grand Prix,69,857,Oscar Piastri,McLaren,7.0,6.511607100961812,8
+1186,2026.0,18.0,United States Grand Prix,69,876,Arvid Lindblad,RB F1 Team,9.0,8.76745753780019,9
+1186,2026.0,18.0,United States Grand Prix,69,859,Liam Lawson,RB F1 Team,10.0,8.853594005546341,10
+1186,2026.0,18.0,United States Grand Prix,69,842,Pierre Gasly,Alpine F1 Team,11.0,10.9053639091238,11
+1186,2026.0,18.0,United States Grand Prix,69,807,Nico Hülkenberg,Audi,12.0,11.489627569901211,12
+1186,2026.0,18.0,United States Grand Prix,69,861,Franco Colapinto,Alpine F1 Team,14.0,12.047566188037017,13
+1186,2026.0,18.0,United States Grand Prix,69,866,Gabriel Bortoleto,Audi,13.0,12.840185344090298,14
+1186,2026.0,18.0,United States Grand Prix,69,839,Esteban Ocon,Haas F1 Team,17.0,13.330973158064307,15
+1186,2026.0,18.0,United States Grand Prix,69,860,Oliver Bearman,Haas F1 Team,16.0,13.765219807283975,16
+1186,2026.0,18.0,United States Grand Prix,69,4,Fernando Alonso,Aston Martin,15.0,13.957856851573734,17
+1186,2026.0,18.0,United States Grand Prix,69,840,Lance Stroll,Aston Martin,18.0,14.67825004745446,18
+1186,2026.0,18.0,United States Grand Prix,69,832,Carlos Sainz,Williams,19.0,14.809513714236752,19
+1186,2026.0,18.0,United States Grand Prix,69,815,Sergio Pérez,Cadillac F1 Team,21.0,16.03766570398102,20
+1186,2026.0,18.0,United States Grand Prix,69,848,Alexander Albon,Williams,20.0,16.292386122418026,21
+1186,2026.0,18.0,United States Grand Prix,69,822,Valtteri Bottas,Cadillac F1 Team,22.0,17.374690482049832,22
+1187,2026.0,19.0,Mexico City Grand Prix,32,1,Lewis Hamilton,Ferrari,1.0,3.16061033963743,1
+1187,2026.0,19.0,Mexico City Grand Prix,32,847,George Russell,Mercedes,2.0,3.2419740657151506,2
+1187,2026.0,19.0,Mexico City Grand Prix,32,830,Max Verstappen,Red Bull,4.0,3.7433462241787434,3
+1187,2026.0,19.0,Mexico City Grand Prix,32,863,Andrea Kimi Antonelli,Mercedes,5.0,4.272818008427695,4
+1187,2026.0,19.0,Mexico City Grand Prix,32,846,Lando Norris,McLaren,6.0,5.510702976382365,5
+1187,2026.0,19.0,Mexico City Grand Prix,32,844,Charles Leclerc,Ferrari,3.0,5.752111078274703,6
+1187,2026.0,19.0,Mexico City Grand Prix,32,872,Isack Hadjar,Red Bull,7.0,6.355511604845391,7
+1187,2026.0,19.0,Mexico City Grand Prix,32,876,Arvid Lindblad,RB F1 Team,8.0,8.717253834036542,8
+1187,2026.0,19.0,Mexico City Grand Prix,32,857,Oscar Piastri,McLaren,12.0,8.919222464221528,9
+1187,2026.0,19.0,Mexico City Grand Prix,32,861,Franco Colapinto,Alpine F1 Team,11.0,9.882642315201705,10
+1187,2026.0,19.0,Mexico City Grand Prix,32,807,Nico Hülkenberg,Audi,10.0,9.904621410769934,11
+1187,2026.0,19.0,Mexico City Grand Prix,32,839,Esteban Ocon,Haas F1 Team,,10.568589348664862,12
+1187,2026.0,19.0,Mexico City Grand Prix,32,842,Pierre Gasly,Alpine F1 Team,9.0,10.690503806565966,13
+1187,2026.0,19.0,Mexico City Grand Prix,32,860,Oliver Bearman,Haas F1 Team,14.0,12.41353368516266,14
+1187,2026.0,19.0,Mexico City Grand Prix,32,866,Gabriel Bortoleto,Audi,13.0,12.673798510995027,15
+1187,2026.0,19.0,Mexico City Grand Prix,32,859,Liam Lawson,RB F1 Team,22.0,12.835871151633256,16
+1187,2026.0,19.0,Mexico City Grand Prix,32,832,Carlos Sainz,Williams,15.0,13.054064129788712,17
+1187,2026.0,19.0,Mexico City Grand Prix,32,4,Fernando Alonso,Aston Martin,17.0,14.335866696634403,18
+1187,2026.0,19.0,Mexico City Grand Prix,32,840,Lance Stroll,Aston Martin,19.0,14.804267492552706,19
+1187,2026.0,19.0,Mexico City Grand Prix,32,848,Alexander Albon,Williams,16.0,15.694338481367982,20
+1187,2026.0,19.0,Mexico City Grand Prix,32,815,Sergio Pérez,Cadillac F1 Team,20.0,16.293483853872257,21
+1187,2026.0,19.0,Mexico City Grand Prix,32,822,Valtteri Bottas,Cadillac F1 Team,21.0,17.105569164738288,22
+1188,2026.0,20.0,São Paulo Grand Prix,18,846,Lando Norris,McLaren,1.0,1.8634235089824058,1
+1188,2026.0,20.0,São Paulo Grand Prix,18,847,George Russell,Mercedes,2.0,3.387498171544162,2
+1188,2026.0,20.0,São Paulo Grand Prix,18,863,Andrea Kimi Antonelli,Mercedes,3.0,3.842463414960193,3
+1188,2026.0,20.0,São Paulo Grand Prix,18,830,Max Verstappen,Red Bull,16.0,5.223555916305917,4
+1188,2026.0,20.0,São Paulo Grand Prix,18,872,Isack Hadjar,Red Bull,7.0,6.573104702468639,5
+1188,2026.0,20.0,São Paulo Grand Prix,18,859,Liam Lawson,RB F1 Team,5.0,6.637140952602461,6
+1188,2026.0,20.0,São Paulo Grand Prix,18,807,Nico Hülkenberg,Audi,6.0,7.181758095355072,7
+1188,2026.0,20.0,São Paulo Grand Prix,18,844,Charles Leclerc,Ferrari,4.0,7.263180067752839,8
+1188,2026.0,20.0,São Paulo Grand Prix,18,857,Oscar Piastri,McLaren,12.0,8.946346123682076,9
+1188,2026.0,20.0,São Paulo Grand Prix,18,1,Lewis Hamilton,Ferrari,11.0,9.013460527755127,10
+1188,2026.0,20.0,São Paulo Grand Prix,18,860,Oliver Bearman,Haas F1 Team,8.0,10.111603855462798,11
+1188,2026.0,20.0,São Paulo Grand Prix,18,4,Fernando Alonso,Aston Martin,9.0,10.878625271191096,12
+1188,2026.0,20.0,São Paulo Grand Prix,18,848,Alexander Albon,Williams,10.0,11.003790481477226,13
+1188,2026.0,20.0,São Paulo Grand Prix,18,839,Esteban Ocon,Haas F1 Team,13.0,11.606754449160874,14
+1188,2026.0,20.0,São Paulo Grand Prix,18,876,Arvid Lindblad,RB F1 Team,14.0,11.739539959581897,15
+1188,2026.0,20.0,São Paulo Grand Prix,18,832,Carlos Sainz,Williams,15.0,12.575925706746835,16
+1188,2026.0,20.0,São Paulo Grand Prix,18,866,Gabriel Bortoleto,Audi,22.0,13.130631352912696,17
+1188,2026.0,20.0,São Paulo Grand Prix,18,861,Franco Colapinto,Alpine F1 Team,17.0,13.316619665403188,18
+1188,2026.0,20.0,São Paulo Grand Prix,18,842,Pierre Gasly,Alpine F1 Team,18.0,13.508886927591112,19
+1188,2026.0,20.0,São Paulo Grand Prix,18,840,Lance Stroll,Aston Martin,19.0,15.300405023667667,20
+1188,2026.0,20.0,São Paulo Grand Prix,18,815,Sergio Pérez,Cadillac F1 Team,21.0,15.78612889271223,21
+1188,2026.0,20.0,São Paulo Grand Prix,18,822,Valtteri Bottas,Cadillac F1 Team,20.0,16.383492790251445,22
+1189,2026.0,21.0,Las Vegas Grand Prix,80,830,Max Verstappen,Red Bull,2.0,3.339798491509014,1
+1189,2026.0,21.0,Las Vegas Grand Prix,80,863,Andrea Kimi Antonelli,Mercedes,1.0,3.618702050264551,2
+1189,2026.0,21.0,Las Vegas Grand Prix,80,847,George Russell,Mercedes,3.0,3.735604507074648,3
+1189,2026.0,21.0,Las Vegas Grand Prix,80,846,Lando Norris,McLaren,4.0,4.597586133616849,4
+1189,2026.0,21.0,Las Vegas Grand Prix,80,872,Isack Hadjar,Red Bull,5.0,5.61939607688262,5
+1189,2026.0,21.0,Las Vegas Grand Prix,80,857,Oscar Piastri,McLaren,7.0,6.922500538184396,6
+1189,2026.0,21.0,Las Vegas Grand Prix,80,844,Charles Leclerc,Ferrari,11.0,8.083537236317945,7
+1189,2026.0,21.0,Las Vegas Grand Prix,80,876,Arvid Lindblad,RB F1 Team,6.0,8.154884523633132,8
+1189,2026.0,21.0,Las Vegas Grand Prix,80,1,Lewis Hamilton,Ferrari,12.0,8.455981404000768,9
+1189,2026.0,21.0,Las Vegas Grand Prix,80,859,Liam Lawson,RB F1 Team,8.0,8.747849931661362,10
+1189,2026.0,21.0,Las Vegas Grand Prix,80,861,Franco Colapinto,Alpine F1 Team,10.0,9.790509932389563,11
+1189,2026.0,21.0,Las Vegas Grand Prix,80,842,Pierre Gasly,Alpine F1 Team,9.0,10.155198151726564,12
+1189,2026.0,21.0,Las Vegas Grand Prix,80,807,Nico Hülkenberg,Audi,13.0,11.79444188009362,13
+1189,2026.0,21.0,Las Vegas Grand Prix,80,866,Gabriel Bortoleto,Audi,15.0,12.308351172415042,14
+1189,2026.0,21.0,Las Vegas Grand Prix,80,832,Carlos Sainz,Williams,14.0,12.388700058638108,15
+1189,2026.0,21.0,Las Vegas Grand Prix,80,839,Esteban Ocon,Haas F1 Team,17.0,13.558856882748348,16
+1189,2026.0,21.0,Las Vegas Grand Prix,80,848,Alexander Albon,Williams,16.0,14.72432264664506,17
+1189,2026.0,21.0,Las Vegas Grand Prix,80,840,Lance Stroll,Aston Martin,20.0,14.835147046450071,18
+1189,2026.0,21.0,Las Vegas Grand Prix,80,4,Fernando Alonso,Aston Martin,19.0,14.852451713475336,19
+1189,2026.0,21.0,Las Vegas Grand Prix,80,860,Oliver Bearman,Haas F1 Team,22.0,15.252881081855655,20
+1189,2026.0,21.0,Las Vegas Grand Prix,80,815,Sergio Pérez,Cadillac F1 Team,18.0,15.296580080269862,21
+1189,2026.0,21.0,Las Vegas Grand Prix,80,822,Valtteri Bottas,Cadillac F1 Team,21.0,16.451277948465698,22
+1190,2026.0,22.0,Qatar Grand Prix,78,847,George Russell,Mercedes,1.0,1.8010735924202335,1
+1190,2026.0,22.0,Qatar Grand Prix,78,863,Andrea Kimi Antonelli,Mercedes,2.0,4.00181302503417,2
+1190,2026.0,22.0,Qatar Grand Prix,78,846,Lando Norris,McLaren,3.0,4.075768759290718,3
+1190,2026.0,22.0,Qatar Grand Prix,78,830,Max Verstappen,Red Bull,6.0,4.917289487299865,4
+1190,2026.0,22.0,Qatar Grand Prix,78,857,Oscar Piastri,McLaren,4.0,4.989433878573835,5
+1190,2026.0,22.0,Qatar Grand Prix,78,872,Isack Hadjar,Red Bull,5.0,5.974826470628447,6
+1190,2026.0,22.0,Qatar Grand Prix,78,1,Lewis Hamilton,Ferrari,9.0,7.848386394254008,7
+1190,2026.0,22.0,Qatar Grand Prix,78,844,Charles Leclerc,Ferrari,7.0,8.159365750686419,8
+1190,2026.0,22.0,Qatar Grand Prix,78,876,Arvid Lindblad,RB F1 Team,8.0,8.640772009028177,9
+1190,2026.0,22.0,Qatar Grand Prix,78,859,Liam Lawson,RB F1 Team,10.0,9.068333712888847,10
+1190,2026.0,22.0,Qatar Grand Prix,78,842,Pierre Gasly,Alpine F1 Team,12.0,10.90674857853704,11
+1190,2026.0,22.0,Qatar Grand Prix,78,860,Oliver Bearman,Haas F1 Team,11.0,11.574180578592589,12
+1190,2026.0,22.0,Qatar Grand Prix,78,839,Esteban Ocon,Haas F1 Team,15.0,11.669911086421173,13
+1190,2026.0,22.0,Qatar Grand Prix,78,861,Franco Colapinto,Alpine F1 Team,14.0,11.721595132674226,14
+1190,2026.0,22.0,Qatar Grand Prix,78,807,Nico Hülkenberg,Audi,16.0,12.429257624682746,15
+1190,2026.0,22.0,Qatar Grand Prix,78,866,Gabriel Bortoleto,Audi,13.0,12.580499799220858,16
+1190,2026.0,22.0,Qatar Grand Prix,78,832,Carlos Sainz,Williams,17.0,14.428345658022275,17
+1190,2026.0,22.0,Qatar Grand Prix,78,4,Fernando Alonso,Aston Martin,19.0,14.553529136940181,18
+1190,2026.0,22.0,Qatar Grand Prix,78,840,Lance Stroll,Aston Martin,20.0,15.15951399976626,19
+1190,2026.0,22.0,Qatar Grand Prix,78,815,Sergio Pérez,Cadillac F1 Team,22.0,15.235974530620263,20
+1190,2026.0,22.0,Qatar Grand Prix,78,848,Alexander Albon,Williams,18.0,15.352715780194986,21
+1190,2026.0,22.0,Qatar Grand Prix,78,822,Valtteri Bottas,Cadillac F1 Team,21.0,16.650803305657337,22
+1191,2026.0,23.0,Abu Dhabi Grand Prix,24,847,George Russell,Mercedes,3.0,4.033499569960767,1
+1191,2026.0,23.0,Abu Dhabi Grand Prix,24,830,Max Verstappen,Red Bull,4.0,4.364316664752298,2
+1191,2026.0,23.0,Abu Dhabi Grand Prix,24,863,Andrea Kimi Antonelli,Mercedes,2.0,4.495534870513419,3
+1191,2026.0,23.0,Abu Dhabi Grand Prix,24,872,Isack Hadjar,Red Bull,1.0,4.703714376905414,4
+1191,2026.0,23.0,Abu Dhabi Grand Prix,24,857,Oscar Piastri,McLaren,5.0,5.529322106330133,5
+1191,2026.0,23.0,Abu Dhabi Grand Prix,24,846,Lando Norris,McLaren,7.0,6.23736833410469,6
+1191,2026.0,23.0,Abu Dhabi Grand Prix,24,1,Lewis Hamilton,Ferrari,6.0,6.627472241670662,7
+1191,2026.0,23.0,Abu Dhabi Grand Prix,24,844,Charles Leclerc,Ferrari,8.0,8.28559629218369,8
+1191,2026.0,23.0,Abu Dhabi Grand Prix,24,876,Arvid Lindblad,RB F1 Team,9.0,8.892079073234965,9
+1191,2026.0,23.0,Abu Dhabi Grand Prix,24,859,Liam Lawson,RB F1 Team,10.0,9.681255847221008,10
+1191,2026.0,23.0,Abu Dhabi Grand Prix,24,842,Pierre Gasly,Alpine F1 Team,11.0,11.006144392899015,11
+1191,2026.0,23.0,Abu Dhabi Grand Prix,24,807,Nico Hülkenberg,Audi,12.0,11.731445432077138,12
+1191,2026.0,23.0,Abu Dhabi Grand Prix,24,861,Franco Colapinto,Alpine F1 Team,13.0,12.124271515151788,13
+1191,2026.0,23.0,Abu Dhabi Grand Prix,24,860,Oliver Bearman,Haas F1 Team,14.0,12.341650117084596,14
+1191,2026.0,23.0,Abu Dhabi Grand Prix,24,832,Carlos Sainz,Williams,15.0,12.539066843790144,15
+1191,2026.0,23.0,Abu Dhabi Grand Prix,24,866,Gabriel Bortoleto,Audi,16.0,12.754488194316894,16
+1191,2026.0,23.0,Abu Dhabi Grand Prix,24,839,Esteban Ocon,Haas F1 Team,18.0,13.460483910749579,17
+1191,2026.0,23.0,Abu Dhabi Grand Prix,24,840,Lance Stroll,Aston Martin,20.0,14.569666636277507,18
+1191,2026.0,23.0,Abu Dhabi Grand Prix,24,4,Fernando Alonso,Aston Martin,19.0,14.964861972804643,19
+1191,2026.0,23.0,Abu Dhabi Grand Prix,24,848,Alexander Albon,Williams,17.0,15.376538426289166,20
+1191,2026.0,23.0,Abu Dhabi Grand Prix,24,815,Sergio Pérez,Cadillac F1 Team,22.0,15.681577305410638,21
+1191,2026.0,23.0,Abu Dhabi Grand Prix,24,822,Valtteri Bottas,Cadillac F1 Team,21.0,16.786844081027905,22
